@@ -11,7 +11,7 @@ body:
     id: app_version
     attributes:
       label: FM Companion version
-      description: In the app's Settings (gear at the top right), or the installer's file name.
+      description: The version in the installer's file name (fm-companion-<version>-setup.exe), or in Windows Settings > Apps > Installed apps.
       placeholder: e.g. 0.9.0-beta.1
     validations:
       required: true
