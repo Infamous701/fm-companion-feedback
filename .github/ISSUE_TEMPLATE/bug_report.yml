@@ -1,0 +1,74 @@
+name: Bug report
+description: Report a crash, wrong data or a screen that doesn't work in FM Companion
+labels: ["bug", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting! **This issue will be public**, so don't paste personal details.
+
+  - type: input
+    id: app_version
+    attributes:
+      label: FM Companion version
+      description: In the app's Settings (gear at the top right), or the installer's file name.
+      placeholder: e.g. 0.9.0-beta.1
+    validations:
+      required: true
+
+  - type: input
+    id: fm_version
+    attributes:
+      label: Football Manager version
+      placeholder: e.g. FM27 27.1.1
+    validations:
+      required: true
+
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Game store / platform
+      options:
+        - Steam
+        - Xbox App / Game Pass
+        - Epic Games Store
+        - Other
+    validations:
+      required: true
+
+  - type: dropdown
+    id: layout
+    attributes:
+      label: Did the app show the amber "New game version" banner?
+      options:
+        - "No"
+        - "Yes"
+        - Not sure
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: What went wrong, and what you expected instead. Screenshots help (drag them in).
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Load my save in FM27
+        2. Open FM Companion and go to...
+        3. Click...
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Log or error message
+      description: |
+        Any error text the app showed, or the last lines of `app.log` (type `%APPDATA%\dev.fmcompanion.app` into the
+        File Explorer address bar to find it). Remove anything personal first.
+      render: text
